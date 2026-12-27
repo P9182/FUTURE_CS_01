@@ -20,3 +20,7 @@ Screenshots are stored in the Evidence folder.
 ## Conclusion
 This is a preliminary practice assessment.
 Findings require verification before being treated as confirmed vulnerabilities.
+
+## Vulnerability Assessment Report
+
+[View Designed Report (PDF)](Vulnerability%20Assessment%20Report.pdf)
