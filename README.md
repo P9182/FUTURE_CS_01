@@ -1,27 +1,27 @@
-# Future Interns - Cyber Security
+# OWASP Juice Shop – Practice Evidence
 
-## Task 1: Vulnerability Assessment
+## Purpose
+This folder contains screenshots from my local OWASP Juice Shop security learning exercise.
 
-- Tool: Nmap
-- Tool: OWASP ZAP
-- Practice Website: http://example.com
+## Target
+http://localhost:3000
 
-## Security Observations
-1. Missing CSP Header
-2. Missing Anti-clickjacking Header
-3. Missing HSTS Header
-4. Missing X-Content-Type-Options Header
-5. Cross-Domain Misconfiguration
-6. Cache-Control Review
+## Environment
+- OWASP Juice Shop (local training lab)
+- Browser: Google Chrome
+- Tool: Chrome Developer Tools
 
-## Evidence
-Screenshots are stored in the Evidence folder.
+## Scope
+Read-only observation of the application and its HTTP response security headers.
 
-## Conclusion
-This is a preliminary practice assessment.
-Findings require verification before being treated as confirmed vulnerabilities.
+## Note
+This is a local training exercise, not an assessment of a live public website.
+## Preliminary Header Observations
 
+- X-Content-Type-Options: nosniff – Present
+- X-Frame-Options: SAMEORIGIN – Present
+- Referrer-Policy: strict-origin-when-cross-origin – Present
+- Content-Security-Policy: Not observed
+- Strict-Transport-Security: Not observed on local HTTP
 
-## Vulnerability Assessment Report
-
-[View Designed Report (PDF)](VULNERABILITY%20ASSESSMENT%20REPORT.pdf)
+These are preliminary observations from a local training lab.
