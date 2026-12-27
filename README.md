@@ -1,27 +1,22 @@
-# OWASP Juice Shop – Practice Evidence
+# Future Interns – Cyber Security Internship
 
-## Purpose
-This folder contains screenshots from my local OWASP Juice Shop security learning exercise.
+## Task 1: Vulnerability Assessment Report
 
-## Target
-http://localhost:3000
+This repository contains my cybersecurity internship Task 1 work.
 
-## Environment
-- OWASP Juice Shop (local training lab)
-- Browser: Google Chrome
-- Tool: Chrome Developer Tools
+## Tools Used
+- Nmap
+- OWASP ZAP (Passive Scanning)
+- Browser Developer Tools
+- Canva
 
-## Scope
-Read-only observation of the application and its HTTP response security headers.
+## Project Report
+[View Vulnerability Assessment Report (PDF)](VULNERABILITY%20ASSESSMENT%20REPORT.pdf)
 
-## Note
-This is a local training exercise, not an assessment of a live public website.
-## Preliminary Header Observations
+## Evidence
+See the Evidence folder for original Task 1 screenshots.
 
-- X-Content-Type-Options: nosniff – Present
-- X-Frame-Options: SAMEORIGIN – Present
-- Referrer-Policy: strict-origin-when-cross-origin – Present
-- Content-Security-Policy: Not observed
-- Strict-Transport-Security: Not observed on local HTTP
+## Additional Practice
+The Juice_Shop_Evidence folder contains screenshots from a local OWASP Juice Shop training exercise.
 
-These are preliminary observations from a local training lab.
+Note: The Juice Shop exercise was conducted locally and is not a live public website assessment.
