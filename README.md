@@ -11,7 +11,7 @@ This repository contains my cybersecurity internship Task 1 work.
 - Canva
 
 ## Project Report
-[View Vulnerability Assessment Report (PDF)](VULNERABILITY%20ASSESSMENT%20REPORT.pdf)
+[View Vulnerability Assessment Report (PDF)](VULNERABILITY%20ASSESSMENT%20REPORT%20%283%29.pdf)
 
 ## Evidence
 See the Evidence folder for original Task 1 screenshots.
